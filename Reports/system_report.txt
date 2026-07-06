@@ -1,0 +1,92 @@
+Hostname:
+labvm
+
+Current User:
+devasc
+
+Kernel Version:
+5.4.0-37-generic
+
+CPU Information:
+Architecture:                    x86_64
+CPU op-mode(s):                  32-bit, 64-bit
+Byte Order:                      Little Endian
+Address sizes:                   46 bits physical, 48 bits virtual
+CPU(s):                          2
+On-line CPU(s) list:             0,1
+Thread(s) per core:              1
+Core(s) per socket:              2
+Socket(s):                       1
+NUMA node(s):                    1
+Vendor ID:                       GenuineIntel
+CPU family:                      6
+Model:                           151
+Model name:                      12th Gen Intel(R) Core(TM) i7-12700
+Stepping:                        2
+CPU MHz:                         2111.998
+BogoMIPS:                        4223.99
+Hypervisor vendor:               KVM
+Virtualization type:             full
+L1d cache:                       96 KiB
+L1i cache:                       64 KiB
+L2 cache:                        2.5 MiB
+L3 cache:                        50 MiB
+NUMA node0 CPU(s):               0,1
+Vulnerability Itlb multihit:     Not affected
+Vulnerability L1tf:              Not affected
+Vulnerability Mds:               Not affected
+Vulnerability Meltdown:          Not affected
+Vulnerability Spec store bypass: Vulnerable
+Vulnerability Spectre v1:        Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:        Mitigation; Enhanced IBRS, RSB filling
+Vulnerability Srbds:             Not affected
+Vulnerability Tsx async abort:   Not affected
+Flags:                           fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch invpcid_single ibrs_enhanced fsgsbase bmi1 avx2 bmi2 invpcid rdseed adx clflushopt sha_ni arat md_clear flush_l1d arch_capabilities
+
+Memory Information:
+              total        used        free      shared  buff/cache   available
+Mem:          3.8Gi       632Mi       779Mi        14Mi       2.5Gi       3.0Gi
+Swap:         2.0Gi       1.0Mi       2.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+udev            1.9G     0  1.9G   0% /dev
+tmpfs           394M  1.2M  393M   1% /run
+/dev/sda5        31G   15G   15G  51% /
+tmpfs           2.0G     0  2.0G   0% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+tmpfs           2.0G     0  2.0G   0% /sys/fs/cgroup
+/dev/loop3      188M  188M     0 100% /snap/chromium/3396
+/dev/loop2      128K  128K     0 100% /snap/bare/5
+/dev/loop4      106M  106M     0 100% /snap/core/17292
+/dev/loop0      157M  157M     0 100% /snap/chromium/1193
+/dev/loop1      426M  426M     0 100% /snap/code/247
+/dev/loop5      380M  380M     0 100% /snap/code/240
+/dev/loop6      106M  106M     0 100% /snap/core/17284
+/dev/loop7       55M   55M     0 100% /snap/core18/1754
+/dev/loop8       67M   67M     0 100% /snap/core24/1643
+/dev/loop9       64M   64M     0 100% /snap/core20/2866
+/dev/loop10      56M   56M     0 100% /snap/core18/2999
+/dev/loop11      88M   88M     0 100% /snap/drawio/33
+/dev/loop12     165M  165M     0 100% /snap/gnome-3-28-1804/198
+/dev/loop14     395M  395M     0 100% /snap/mesa-2404/1165
+/dev/loop15      63M   63M     0 100% /snap/gtk-common-themes/1506
+/dev/loop13     607M  607M     0 100% /snap/gnome-46-2404/153
+/dev/loop16     164M  164M     0 100% /snap/postman/113
+/dev/loop19      74M   74M     0 100% /snap/core22/2411
+/dev/loop17      67M   67M     0 100% /snap/core24/1587
+/dev/loop18     162M  162M     0 100% /snap/gnome-3-28-1804/128
+/dev/loop21     128M  128M     0 100% /snap/drawio/255
+/dev/loop20     402M  402M     0 100% /snap/mesa-2404/1781
+/dev/loop23     175M  175M     0 100% /snap/postman/360
+/dev/loop22      64M   64M     0 100% /snap/core20/2769
+/dev/loop24      50M   50M     0 100% /snap/cups/1170
+/dev/loop25      92M   92M     0 100% /snap/gtk-common-themes/1535
+/dev/sda1       511M  4.0K  511M   1% /boot/efi
+tmpfs           394M   20K  394M   1% /run/user/900
+
+Docker Version:
+Docker version 19.03.8, build afacb8b7f0
+
+IP Address:
+10.0.2.15 192.0.2.1 192.0.2.2 192.0.2.3 192.0.2.4 192.0.2.5 172.17.0.1 fd17:625c:f037:2:a00:27ff:fee9:3de6 

@@ -1,0 +1,43 @@
+version: '3.3'
+
+services:
+
+  nginx:
+    image: student-webapp:latest
+    container_name: nginx-service
+    restart: always
+    ports:
+      - "8080:80"
+    environment:
+      APP_NAME: DockerFinal
+      STUDENT: Kennedy Adriano
+    volumes:
+      - ./Website:/usr/share/nginx/html
+    networks:
+      - final-network
+
+  python:
+    image: python:3.11
+    container_name: python-service
+    restart: always
+    command: tail -f /dev/null
+    environment:
+      PYTHON_ENV: production
+    volumes:
+      - ./Scripts:/app
+    networks:
+      - final-network
+
+  redis:
+    image: redis:6.2
+    container_name: redis-service
+    restart: always
+    command: redis-server --save "" --appendonly no
+    ports:
+      - "6379:6379"
+    networks:
+      - final-network
+
+networks:
+  final-network:
+    driver: bridge
